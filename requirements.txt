@@ -1,0 +1,22 @@
+# Core dependencies for the web scraping application
+
+# Web scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Web framework - choose one based on your preference
+Flask>=2.3.0
+# Alternatively, use FastAPI: FastAPI>=0.95.0
+
+# Scheduled tasks
+APScheduler>=3.10.0
+
+# Environment configuration
+python-dotenv>=0.21.0
+
+# Database
+sqlite-utils>=3.30.0
+
+# Additional utilities
+python-dateutil>=2.8.0
